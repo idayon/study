@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03 02:15",
- "fetched": 622,
+ "updated": "2026-12-04 06:20",
+ "fetched": 658,
  "jobs": [
   {
    "id": "alio-307238",
@@ -197,6 +197,24 @@
      "label": "원서 마감",
      "date": "2026-12-16",
      "note": "접수 12.02~"
+    }
+   ]
+  },
+  {
+   "id": "alio-307746",
+   "org": "한국조세재정연구원",
+   "role": "[한국조세재정연구원] 행정직(전문원) 신규인력채용",
+   "status": "새 공고",
+   "auto": true,
+   "score": 12,
+   "url": "https://www.kipf.re.kr/kor/Plaza/Recruitment/kiRecruitment/view.do?cntNo=455",
+   "memo": "추천 12점 · 세종 9 · 지역인재 가점 +2 · 사무 +1\n정규직 · 신입+경력 · 1명 · 세종",
+   "stages": [
+    {
+     "type": "서류",
+     "label": "원서 마감",
+     "date": "2026-12-17",
+     "note": "접수 12.03~"
     }
    ]
   },
