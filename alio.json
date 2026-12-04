@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 06:20",
- "fetched": 658,
+ "updated": "2026-12-04 19:55",
+ "fetched": 691,
  "jobs": [
   {
    "id": "alio-307238",
@@ -233,6 +233,24 @@
      "label": "원서 마감",
      "date": "2026-12-17",
      "note": "접수 12.01~"
+    }
+   ]
+  },
+  {
+   "id": "alio-307853",
+   "org": "국악방송",
+   "role": "국악방송 직원 채용 공고",
+   "status": "새 공고",
+   "auto": true,
+   "score": 10,
+   "url": "https://www.igbf.kr/gugak_web/?sub_num=762&state=view&idx=332959",
+   "memo": "추천 10점 · 서울 10\n정규직 · 신입 · 2명 · 서울,전남광주",
+   "stages": [
+    {
+     "type": "서류",
+     "label": "원서 마감",
+     "date": "2026-12-21",
+     "note": "접수 12.04~"
     }
    ]
   }
