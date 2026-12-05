@@ -1,43 +1,7 @@
 {
- "updated": "2026-12-04 19:55",
- "fetched": 691,
+ "updated": "2026-12-05 12:20",
+ "fetched": 579,
  "jobs": [
-  {
-   "id": "alio-307238",
-   "org": "한국원자력안전기술원",
-   "role": "한국원자력안전기술원 2027년 상반기 정규직 직원 채용",
-   "status": "새 공고",
-   "auto": true,
-   "score": 12,
-   "url": "https://kins.recruiter.co.kr",
-   "memo": "추천 12점 · 대전 9 · 지역인재 가점 +2 · 사무 +1\n정규직 · 신입 · 30명 · 대전",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-04",
-     "note": "접수 11.19~"
-    }
-   ]
-  },
-  {
-   "id": "alio-306819",
-   "org": "KDI국제정책대학원",
-   "role": "[KDI국제정책대학원] 2027년도 전임교원 채용공고",
-   "status": "새 공고",
-   "auto": true,
-   "score": 11,
-   "url": "https://www.kdischool.ac.kr/board.es?mid=a60502010000&bid=0037&act=view&list_no=20310",
-   "memo": "추천 11점 · 세종 9 · 지역인재 가점 +2\n정규직 · 신입+경력 · 6명 · 세종",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-04",
-     "note": "접수 11.09~"
-    }
-   ]
-  },
   {
    "id": "alio-307587",
    "org": "주택관리공단(주)",
