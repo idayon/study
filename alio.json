@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 15:25",
- "fetched": 588,
+ "updated": "2026-12-10 19:09",
+ "fetched": 589,
  "jobs": [
   {
    "id": "alio-307308",
@@ -143,6 +143,42 @@
      "label": "원서 마감",
      "date": "2026-12-22",
      "note": "접수 12.08~"
+    }
+   ]
+  },
+  {
+   "id": "alio-307984",
+   "org": "영상물등급위원회",
+   "role": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고",
+   "status": "새 공고",
+   "auto": true,
+   "score": 10,
+   "url": "https://kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1009&nttSn=99985&mi=1111&currPage=1&category=&listCo=10&searchType=all&searchValue=",
+   "memo": "추천 10점 · 부산 9 · 사무 +1\n정규직 · 신입 · 3명 · 부산",
+   "stages": [
+    {
+     "type": "서류",
+     "label": "원서 마감",
+     "date": "2026-12-23",
+     "note": "접수 12.09~"
+    }
+   ]
+  },
+  {
+   "id": "alio-307974",
+   "org": "항공안전기술원",
+   "role": "항공안전기술원 2026년 4차 직원(정규·무기직) 채용 공고",
+   "status": "새 공고",
+   "auto": true,
+   "score": 12,
+   "url": "https://kiast.recruiter.co.kr",
+   "memo": "추천 12점 · 서울 10 · 지역인재 가점 +2\n정규직,무기계약직 · 신입+경력 · 5명 · 서울,인천,세종",
+   "stages": [
+    {
+     "type": "서류",
+     "label": "원서 마감",
+     "date": "2026-12-24",
+     "note": "접수 12.09~"
     }
    ]
   }
