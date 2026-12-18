@@ -1,43 +1,7 @@
 {
- "updated": "2026-12-17 11:01",
- "fetched": 457,
+ "updated": "2026-12-18 10:12",
+ "fetched": 436,
  "jobs": [
-  {
-   "id": "alio-307746",
-   "org": "한국조세재정연구원",
-   "role": "[한국조세재정연구원] 행정직(전문원) 신규인력채용",
-   "status": "새 공고",
-   "auto": true,
-   "score": 12,
-   "url": "https://www.kipf.re.kr/kor/Plaza/Recruitment/kiRecruitment/view.do?cntNo=455",
-   "memo": "추천 12점 · 세종 9 · 지역인재 가점 +2 · 사무 +1\n정규직 · 신입+경력 · 1명 · 세종",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-17",
-     "note": "접수 12.03~"
-    }
-   ]
-  },
-  {
-   "id": "alio-307641",
-   "org": "국립광주과학관",
-   "role": "국립광주과학관 2026년도 제6회 직원 공개경쟁 채용",
-   "status": "새 공고",
-   "auto": true,
-   "score": 6,
-   "url": "https://sciencecenter.recruiter.co.kr/career/job",
-   "memo": "추천 6점 · 광주 5 · 사무 +1\n정규직,비정규직 · 신입 · 6명 · 전남광주",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-17",
-     "note": "접수 12.01~"
-    }
-   ]
-  },
   {
    "id": "alio-308016",
    "org": "주택관리공단(주)",
@@ -161,6 +125,24 @@
      "label": "원서 마감",
      "date": "2026-12-28",
      "note": "접수 12.14~"
+    }
+   ]
+  },
+  {
+   "id": "alio-308156",
+   "org": "국가생명윤리정책원",
+   "role": "제2026-5차 직원 채용 공고",
+   "status": "새 공고",
+   "auto": true,
+   "score": 11,
+   "url": "https://recruit.incruit.com/nibp/",
+   "memo": "추천 11점 · 서울 10 · 사무 +1\n정규직,비정규직 · 신입+경력 · 14명 · 서울",
+   "stages": [
+    {
+     "type": "서류",
+     "label": "원서 마감",
+     "date": "2026-12-31",
+     "note": "접수 12.17~"
     }
    ]
   },
