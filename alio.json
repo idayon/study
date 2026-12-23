@@ -1,43 +1,7 @@
 {
- "updated": "2026-12-21 09:54",
- "fetched": 426,
+ "updated": "2026-12-23 10:56",
+ "fetched": 471,
  "jobs": [
-  {
-   "id": "alio-307853",
-   "org": "국악방송",
-   "role": "국악방송 직원 채용 공고",
-   "status": "새 공고",
-   "auto": true,
-   "score": 10,
-   "url": "https://www.igbf.kr/gugak_web/?sub_num=762&state=view&idx=332959",
-   "memo": "추천 10점 · 서울 10\n정규직 · 신입 · 2명 · 서울,전남광주",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-21",
-     "note": "접수 12.04~"
-    }
-   ]
-  },
-  {
-   "id": "alio-307884",
-   "org": "한국토지주택공사",
-   "role": "한국토지주택공사 스포츠단 선수 채용 공고 (레슬링, 양궁, 근대5종)",
-   "status": "새 공고",
-   "auto": true,
-   "score": 12,
-   "url": "https://www.lh.or.kr/board.es?mid=a10602040000&bid=0035&act=view&list_no=735542&tag=&nPage=1",
-   "memo": "추천 12점 · 서울 10 · 지역인재 가점 +2\n정규직 · 신입 · 4명 · 서울,대전\n⚠️ 본사 진주 — 실제 근무지 확인",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-22",
-     "note": "접수 12.08~"
-    }
-   ]
-  },
   {
    "id": "alio-307984",
    "org": "영상물등급위원회",
@@ -197,6 +161,24 @@
      "label": "원서 마감",
      "date": "2027-01-07",
      "note": "접수 12.16~"
+    }
+   ]
+  },
+  {
+   "id": "alio-308217",
+   "org": "한국농촌경제연구원",
+   "role": "한국농촌경제연구원 2027년도 상반기 정규직 공개모집",
+   "status": "새 공고",
+   "auto": true,
+   "score": 5,
+   "url": "https://www.krei.re.kr/krei/page/69?cmd=view&pst=506051&pageIndex=1",
+   "memo": "추천 5점 · 광주 5\n정규직 · 신입+경력 · 4명 · 전남광주",
+   "stages": [
+    {
+     "type": "서류",
+     "label": "원서 마감",
+     "date": "2027-01-11",
+     "note": "접수 12.21~"
     }
    ]
   }
