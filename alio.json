@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-23 10:56",
- "fetched": 471,
+ "updated": "2026-12-24 11:14",
+ "fetched": 480,
  "jobs": [
-  {
-   "id": "alio-307984",
-   "org": "영상물등급위원회",
-   "role": "영상물등급위원회 2027년도 정규직(일반행정) 신입 채용 공고",
-   "status": "새 공고",
-   "auto": true,
-   "score": 10,
-   "url": "https://kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1009&nttSn=99985&mi=1111&currPage=1&category=&listCo=10&searchType=all&searchValue=",
-   "memo": "추천 10점 · 부산 9 · 사무 +1\n정규직 · 신입 · 3명 · 부산",
-   "stages": [
-    {
-     "type": "서류",
-     "label": "원서 마감",
-     "date": "2026-12-23",
-     "note": "접수 12.09~"
-    }
-   ]
-  },
   {
    "id": "alio-307974",
    "org": "항공안전기술원",
